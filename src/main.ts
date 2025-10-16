@@ -18,14 +18,11 @@ new Text({
     baseline: 'top'
 });
 
-// Loop
+// Logic
 
-engine.loop = () => {
+snowFlake(wings);
 
-    pen.ereaseAll();
-    snowFlake(wings);
-
-};
+// Helper functions
 
 function snowFlake(wings: number) {
 
